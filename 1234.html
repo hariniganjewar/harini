@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Information System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #004080;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 30px;
+      display: none;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    .chatbox {
+      border: 1px solid #ccc;
+      background: white;
+      padding: 15px;
+      max-width: 400px;
+      margin: auto;
+    }
+
+    .message {
+      padding: 8px;
+      margin: 5px 0;
+      border-radius: 5px;
+    }
+
+    .bot {
+      background: #e0f0ff;
+      text-align: left;
+    }
+
+    .user {
+      background: #d0ffd0;
+      text-align: right;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    table, th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+  <script>
+    function showSection(id) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <h1>Intelligent Campus Information System</h1>
+    <nav>
+      <a href="#" onclick="showSection('home')">Home</a>
+      <a href="#" onclick="showSection('chatbot')">Chatbot</a>
+      <a href="#" onclick="showSection('schedules')">Schedules</a>
+      <a href="#" onclick="showSection('facilities')">Facilities</a>
+      <a href="#" onclick="showSection('events')">Events</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="active">
+    <h2>Welcome Students!</h2>
+    <p>This system helps you with campus-related queries and services.</p>
+    <p>Use the menu above to explore.</p>
+  </section>
+
+  <!-- Chatbot Section -->
+  <section id="chatbot">
+    <h2>Campus Chatbot</h2>
+    <div class="chatbox">
+      <div class="message bot">Hello! How can I help you?</div>
+      <div class="message user">What are library timings?</div>
+      <div class="message bot">Library is open from 9 AM to 8 PM.</div>
+      <div class="message user">When is the next event?</div>
+      <div class="message bot">The Tech Fest is on 20th Sept at the Auditorium.</div>
+    </div>
+  </section>
+
+  <!-- Schedules Section -->
+  <section id="schedules">
+    <h2>Academic Schedules</h2>
+    <table>
+      <tr>
+        <th>Course</th>
+        <th>Day</th>
+        <th>Time</th>
+        <th>Room</th>
+      </tr>
+      <tr>
+        <td>Computer Science 101</td>
+        <td>Mon, Wed</td>
+        <td>10:00 - 11:00 AM</td>
+        <td>Lab 1</td>
+      </tr>
+      <tr>
+        <td>Math 101</td>
+        <td>Tue, Thu</td>
+        <td>11:00 - 12:00 PM</td>
+        <td>Room 202</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Facilities Section -->
+  <section id="facilities">
+    <h2>Facilities & Timings</h2>
+    <ul>
+      <li><b>Library:</b> 9 AM - 8 PM</li>
+      <li><b>Cafeteria:</b> 8 AM - 7 PM</li>
+      <li><b>Computer Lab:</b> 9 AM - 6 PM</li>
+    </ul>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events">
+    <h2>Campus Events</h2>
+    <ul>
+      <li><b>Tech Fest:</b> 20th Sept, Auditorium</li>
+      <li><b>Cultural Night:</b> 25th Sept, Open Ground</li>
+      <li><b>Sports Meet:</b> 30th Sept, Sports Complex</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Your College Hackathon Project</p>
+  </footer>
+
+</body>
+</html>
